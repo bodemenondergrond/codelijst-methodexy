@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:be.vlaanderen.bodemenondergrond.data.id.graph:codelijst-methodexy">
+  <xs:simpleType name="be.vlaanderen.bodemenondergrond.data.id.conceptscheme.methodexy">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_in_google_earth" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_grb" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_kadasterplan" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_orthofoto" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_popp_kaart" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_topokaart" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/getransformeerde_coordinaten_uit_dossier" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps_rtk_flepos" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps_statische_fasemeting" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/methode_onbekend" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/topografisch_ingemeten" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/totaalstation" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/uit_dossier" />
+    </xs:restriction>
+  </xs:simpleType>
+</xs:schema>

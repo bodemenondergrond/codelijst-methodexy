@@ -1,0 +1,180 @@
+[
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_in_google_earth",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gedigitaliseerd_in_google_earth",
+        "definition": "De X en Y coördinaten zijn bepaald op basis van de ligging op de Google Earth kaart.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gedigitaliseerd_in_google_earth",
+        "note": "De X en Y coördinaten zijn bepaald op basis van de ligging op de Google Earth kaart.",
+        "prefLabel": "gedigitaliseerd in Google Earth",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_grb",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gedigitaliseerd_op_grb",
+        "definition": "De X en Y coördinaten zijn bepaald op basis van de ligging op het Grootschalig Referentie Bestand of Basiskaart Vlaanderen (GRB).",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gedigitaliseerd_op_grb",
+        "note": "De X en Y coördinaten zijn bepaald op basis van de ligging op het Grootschalig Referentie Bestand of Basiskaart Vlaanderen (GRB).",
+        "prefLabel": "gedigitaliseerd op GRB",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_kadasterplan",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gedigitaliseerd_op_kadasterplan",
+        "definition": "De X en Y coördinaten zijn bepaald op basis van de ligging op het kadastraal plan.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gedigitaliseerd_op_kadasterplan",
+        "note": "De X en Y coördinaten zijn bepaald op basis van de ligging op het kadastraal plan.",
+        "prefLabel": "gedigitaliseerd op kadasterplan",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_orthofoto",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gedigitaliseerd_op_orthofoto",
+        "definition": "De X en Y coördinaten zijn bepaald op basis van de ligging op digitale luchtfoto's (orthofoto's).",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gedigitaliseerd_op_orthofoto",
+        "note": "De X en Y coördinaten zijn bepaald op basis van de ligging op digitale luchtfoto's (orthofoto's).",
+        "prefLabel": "gedigitaliseerd op orthofoto",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_popp_kaart",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gedigitaliseerd_op_popp_kaart",
+        "definition": "De X en Y coördinaten zijn bepaald op basis van de ligging op de Atlas Cadastrale Parcellaire de la Belgique, 1842 - 1879 (POPP).",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gedigitaliseerd_op_popp_kaart",
+        "note": "De X en Y coördinaten zijn bepaald op basis van de ligging op de Atlas Cadastrale Parcellaire de la Belgique, 1842 - 1879 (POPP).",
+        "prefLabel": "gedigitaliseerd op POPP kaart",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_topokaart",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gedigitaliseerd_op_topokaart",
+        "definition": "De X en Y coördinaten zijn bepaald op basis van de ligging op de topografische kaart.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gedigitaliseerd_op_topokaart",
+        "note": "De X en Y coördinaten zijn bepaald op basis van de ligging op de topografische kaart.",
+        "prefLabel": "gedigitaliseerd op topokaart",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/getransformeerde_coordinaten_uit_dossier",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.getransformeerde_coordinaten_uit_dossier",
+        "definition": "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "getransformeerde_coordinaten_uit_dossier",
+        "note": "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport.",
+        "prefLabel": "getransformeerde coördinaten uit dossier",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps",
+        "definition": "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gps",
+        "note": "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+        "prefLabel": "GPS (nk 10m)",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps_rtk_flepos",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_rtk_flepos",
+        "definition": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van  referentiestations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gps_rtk_flepos",
+        "note": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van  referentiestations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+        "prefLabel": "GPS RTK FLEPOS (nk 2-3cm)",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps_statische_fasemeting",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_statische_fasemeting",
+        "definition": "5cm)",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "gps_statische_fasemeting",
+        "note": "5cm)",
+        "prefLabel": "GPS statische fasemeting (nk 0",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/methode_onbekend",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.methode_onbekend",
+        "definition": "Er is geen informatie beschikbaar over de methode van opmeten van de X en Y coördinaten.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "methode_onbekend",
+        "note": "Er is geen informatie beschikbaar over de methode van opmeten van de X en Y coördinaten.",
+        "prefLabel": "methode onbekend",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/topografisch_ingemeten",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.topografisch_ingemeten",
+        "definition": "De X en Y coördinaten zijn topografisch opgemeten (bijvoorbeeld door een landmeter).",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "topografisch_ingemeten",
+        "note": "De X en Y coördinaten zijn topografisch opgemeten (bijvoorbeeld door een landmeter).",
+        "prefLabel": "topografisch ingemeten",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/totaalstation",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.totaalstation",
+        "definition": "De X en Y coördinaten zijn opgemeten met behulp van een totaalstation.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "totaalstation",
+        "note": "De X en Y coördinaten zijn opgemeten met behulp van een totaalstation.",
+        "prefLabel": "totaalstation",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/uit_dossier",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.uit_dossier",
+        "definition": "De X en Y coördinaten zijn overgenomen uit een dossier of een rapport.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "notation": "uit_dossier",
+        "note": "De X en Y coördinaten zijn overgenomen uit een dossier of een rapport.",
+        "prefLabel": "uit dossier",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
+        "type": "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.conceptscheme.methodexy",
+        "definition": "Methode voor het bepalen van de X en Y waarde (of de ligging) van een object.",
+        "hasTopConcept": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_in_google_earth",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_grb",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_kadasterplan",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_orthofoto",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_popp_kaart",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gedigitaliseerd_op_topokaart",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/getransformeerde_coordinaten_uit_dossier",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps_rtk_flepos",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps_statische_fasemeting",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/methode_onbekend",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/topografisch_ingemeten",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/totaalstation",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/uit_dossier"
+        ],
+        "note": "Methode voor het bepalen van de X en Y waarde (of de ligging) van een object.",
+        "prefLabel": "Codelijst methode XY"
+    }
+]
