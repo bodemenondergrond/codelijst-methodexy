@@ -150,11 +150,11 @@ concept:gps_rtk_flepos dc:identifier "be.vlaanderen.bodemenondergrond.data.id.co
     skos:topConceptOf conceptscheme:methodexy.
 concept:gps_statische_fasemeting dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_statische_fasemeting";
     a skos:Concept;
-    skos:definition "5cm)"@nl;
+    skos:definition "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
     skos:inScheme conceptscheme:methodexy;
     skos:notation "gps_statische_fasemeting";
-    skos:note "5cm)"@nl;
-    skos:prefLabel "GPS statische fasemeting (nk 0"@nl;
+    skos:note "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
+    skos:prefLabel "GPS statische fasemeting (nk 0,5cm)"@nl;
     skos:topConceptOf conceptscheme:methodexy.
 concept:methode_onbekend dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.methode_onbekend";
     a skos:Concept;

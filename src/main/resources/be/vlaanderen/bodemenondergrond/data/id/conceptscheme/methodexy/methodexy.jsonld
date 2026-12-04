@@ -514,11 +514,11 @@
             "id": "concept:gps_statische_fasemeting",
             "type": "skos:Concept",
             "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_statische_fasemeting",
-            "definition": "5cm)",
+            "definition": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
             "inScheme": "conceptscheme:methodexy",
             "notation": "gps_statische_fasemeting",
-            "note": "5cm)",
-            "prefLabel": "GPS statische fasemeting (nk 0",
+            "note": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+            "prefLabel": "GPS statische fasemeting (nk 0,5cm)",
             "topConceptOf": "conceptscheme:methodexy"
         },
         {

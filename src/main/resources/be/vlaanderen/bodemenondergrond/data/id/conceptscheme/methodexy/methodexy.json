@@ -102,11 +102,11 @@
         "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodexy/gps_statische_fasemeting",
         "type": "http://www.w3.org/2004/02/skos/core#Concept",
         "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_statische_fasemeting",
-        "definition": "5cm)",
+        "definition": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
         "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy",
         "notation": "gps_statische_fasemeting",
-        "note": "5cm)",
-        "prefLabel": "GPS statische fasemeting (nk 0",
+        "note": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+        "prefLabel": "GPS statische fasemeting (nk 0,5cm)",
         "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodexy"
     },
     {
