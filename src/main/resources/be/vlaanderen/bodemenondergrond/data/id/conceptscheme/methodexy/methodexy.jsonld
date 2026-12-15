@@ -484,7 +484,10 @@
             "definition": "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport.",
             "inScheme": "conceptscheme:methodexy",
             "notation": "getransformeerde_coordinaten_uit_dossier",
-            "note": "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport.",
+            "note": [
+                "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport.",
+                "Deze code wordt binnen DOV hoofdzakelijk gebruikt voor historische data waarbij de coördinaten in het dossier niet in Lambert 72 staan, maar in een ander systeem (bijvoorbeeld Bonne)."
+            ],
             "prefLabel": "getransformeerde coördinaten uit dossier",
             "topConceptOf": "conceptscheme:methodexy"
         },
@@ -492,10 +495,13 @@
             "id": "concept:gps",
             "type": "skos:Concept",
             "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps",
-            "definition": "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+            "definition": "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
             "inScheme": "conceptscheme:methodexy",
             "notation": "gps",
-            "note": "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+            "note": [
+                "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+                "Deze code wordt binnen DOV hoofdzakelijk gebruikt voor coördinaten opgemeten met een handheld GPS/GNSS systeem (o.a. een smartphone valt hieronder)."
+            ],
             "prefLabel": "GPS (nk 10m)",
             "topConceptOf": "conceptscheme:methodexy"
         },
@@ -503,10 +509,13 @@
             "id": "concept:gps_rtk_flepos",
             "type": "skos:Concept",
             "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_rtk_flepos",
-            "definition": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van  referentiestations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+            "definition": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
             "inScheme": "conceptscheme:methodexy",
             "notation": "gps_rtk_flepos",
-            "note": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van  referentiestations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+            "note": [
+                "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+                "Deze code is specifiek bedoeld voor coördinaten opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk."
+            ],
             "prefLabel": "GPS RTK FLEPOS (nk 2-3cm)",
             "topConceptOf": "conceptscheme:methodexy"
         },
@@ -514,10 +523,13 @@
             "id": "concept:gps_statische_fasemeting",
             "type": "skos:Concept",
             "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_statische_fasemeting",
-            "definition": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+            "definition": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
             "inScheme": "conceptscheme:methodexy",
             "notation": "gps_statische_fasemeting",
-            "note": "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+            "note": [
+                "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+                "Deze code kan gebruikt worden voor alle DGPS (en dus ook RTK) opmetingen waarbij een centimeternauwkeurigheid bereikt wordt. Voor DGPS opmetingen waarbij geen centimeternauwkeurigheid bereikt wordt, dient een andere code gebruikt te worden."
+            ],
             "prefLabel": "GPS statische fasemeting (nk 0,5cm)",
             "topConceptOf": "conceptscheme:methodexy"
         },

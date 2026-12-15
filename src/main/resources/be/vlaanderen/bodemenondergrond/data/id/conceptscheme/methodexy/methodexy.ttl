@@ -129,31 +129,31 @@ concept:getransformeerde_coordinaten_uit_dossier dc:identifier "be.vlaanderen.bo
     skos:definition "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport."@nl;
     skos:inScheme conceptscheme:methodexy;
     skos:notation "getransformeerde_coordinaten_uit_dossier";
-    skos:note "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport."@nl;
+    skos:note "De X en Y coördinaten zijn omgezet op basis van de ligging vermeld in een dossier of een rapport."@nl, "Deze code wordt binnen DOV hoofdzakelijk gebruikt voor historische data waarbij de coördinaten in het dossier niet in Lambert 72 staan, maar in een ander systeem (bijvoorbeeld Bonne)."@nl;
     skos:prefLabel "getransformeerde coördinaten uit dossier"@nl;
     skos:topConceptOf conceptscheme:methodexy.
 concept:gps dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps";
     a skos:Concept;
-    skos:definition "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
+    skos:definition "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
     skos:inScheme conceptscheme:methodexy;
     skos:notation "gps";
-    skos:note "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
+    skos:note "De X en Y coördinaten zijn opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl, "Deze code wordt binnen DOV hoofdzakelijk gebruikt voor coördinaten opgemeten met een handheld GPS/GNSS systeem (o.a. een smartphone valt hieronder)."@nl;
     skos:prefLabel "GPS (nk 10m)"@nl;
     skos:topConceptOf conceptscheme:methodexy.
 concept:gps_rtk_flepos dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_rtk_flepos";
     a skos:Concept;
-    skos:definition "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van  referentiestations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
+    skos:definition "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
     skos:inScheme conceptscheme:methodexy;
     skos:notation "gps_rtk_flepos";
-    skos:note "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van  referentiestations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
+    skos:note "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl, "Deze code is specifiek bedoeld voor coördinaten opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk."@nl;
     skos:prefLabel "GPS RTK FLEPOS (nk 2-3cm)"@nl;
     skos:topConceptOf conceptscheme:methodexy.
 concept:gps_statische_fasemeting dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.gps_statische_fasemeting";
     a skos:Concept;
-    skos:definition "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
+    skos:definition "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
     skos:inScheme conceptscheme:methodexy;
     skos:notation "gps_statische_fasemeting";
-    skos:note "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
+    skos:note "De X en Y coördinaten zijn opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl, "Deze code kan gebruikt worden voor alle DGPS (en dus ook RTK) opmetingen waarbij een centimeternauwkeurigheid bereikt wordt. Voor DGPS opmetingen waarbij geen centimeternauwkeurigheid bereikt wordt, dient een andere code gebruikt te worden."@nl;
     skos:prefLabel "GPS statische fasemeting (nk 0,5cm)"@nl;
     skos:topConceptOf conceptscheme:methodexy.
 concept:methode_onbekend dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodexy.methode_onbekend";

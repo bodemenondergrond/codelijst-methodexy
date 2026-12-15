@@ -86,8 +86,8 @@ metadata :
   dataset :
     provenance:
       label: "Deze codelijst beschrijft de XY methodes"
-    title: "Dataset van de codelijst van bodem en ondergrond."
-    description: "Deze dataset bevat de codelijst van dragers voor het Chemische Stoffen en Omgevingsparameters-Register (CSOR) van de Vlaamse overheid, Departement Omgeving. Een drager beschrijft het medium waarin het kenmerk geobserveerd wordt. De codelijst bevat 11 dragers gepubliceerd als SKOS concept scheme via Linked Data."
+    title: "Dataset van de codelijst methode XY."
+    description: "Deze dataset bevat de codelijst van methodes voor het bepalen van de X en Y waarde (of de ligging) van een object, zoals gebruikt binnen Databank Ondergrond Vlaanderen (DOV). De codelijst bevat 14 methodes gepubliceerd als SKOS concept scheme via Linked Data."
     temporal : https://data.omgeving.vlaanderen.be/id/periodoftime/dataset_omg
     type : http://www.w3.org/ns/dcat#Dataset
   distribution :

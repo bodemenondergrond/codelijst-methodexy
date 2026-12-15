@@ -28,10 +28,10 @@ beo_ont:methodexy
     rdfs:comment
                     "Specifieert hoe de data in de codelijst van xy-methodes te encoderen in RDF (i.e. RDF termen, kardinaliteiten,...)."@en ;
     rdfs:label      "xy-methodes AP Constraints Limited"@en ;
-    dct:abstract    "Het xy-methodes applicatieprofiel specifieert de RDF termen (klassen en properties) en bijhorende constraints die gebruikt worden voor het beschrijven van xy-methodes. Het maakt hierbij zoveel mogelijk gebruik van bestaande termen (klassen en properties) uit bestaande , skos, dbo, dbp en een minimale set van nieuwe termen gedefinieerd in het xy-methodes Vocabularium."@en ;
+    dct:abstract    "Het xy-methodes applicatieprofiel specifieert de RDF termen (klassen en properties) en bijhorende constraints die gebruikt worden voor het beschrijven van xy-methodes. Het maakt hierbij zoveel mogelijk gebruik van bestaande termen (klassen en properties) uit bestaande vocabularia (skos, dbo, dbp) en een minimale set van nieuwe termen gedefinieerd in het xy-methodes Vocabularium."@en ;
     dct:alternative "xy-methodes AP Shapes"@en ;
     dct:creator     beo_ag_cl:creator ;
-    dct:description "Dit is de SHACL encodering van het applicatieprofiel van een xy-methodes dat de eerste stap van de transformatie vanuit csv controleert."@en ;
+    dct:description "Dit is de SHACL encodering van het applicatieprofiel van de codelijst xy-methodes dat de eerste stap van de transformatie vanuit csv controleert."@en ;
     dct:issued      "2023-10-23"^^xsd:date ;
     dct:title       "xy-methodes AP Constraints Limited"@en ;
     xkos:belongsTo  beo_dataset:codelijst-methodexy ;
@@ -62,10 +62,9 @@ ons:schema
 
 ons:matrix
     a                sh:NodeShape ;
-    rdfs:label       "matrix"@en ;
-    sh:name          "matrix"@en ;
-    sh:description   "analysemethodes"@en ;
-    rdfs:comment     "compendia onderhouden door VITO"@en ;
+    rdfs:label       "xy-methode"@en ;
+    sh:name          "xy-methode"@en ;
+    sh:description   "Een methode voor het bepalen van de X en Y waarde (of de ligging) van een object."@en ;
     rdfs:isDefinedBy beo_ont:methodexy, beo_voc:methodexy ;
     sh:property      beo_ps:notation, beo_ps:inScheme,
                      beo_ps:references, beo_ps:definition,
